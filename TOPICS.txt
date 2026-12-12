@@ -1,0 +1,7 @@
+animals
+run-and-gun
+shmup
+side-scroller
+browser-game
+html5-canvas
+javascript
