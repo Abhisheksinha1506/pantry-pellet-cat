@@ -8,6 +8,9 @@ One cat with a pellet gun defends the kitchen, pantry and cellar from mice, roac
 
 **Play it:** https://pantry-pellet-cat.vercel.app
 
+
+![pantry-pellet-cat Architecture](docs/architecture.svg)
+
 ## Features
 
 - Side-view run-and-gun with run, jump, and a rapid pellet gun.
