@@ -8,29 +8,7 @@ One cat with a pellet gun defends the kitchen, pantry and cellar from mice, roac
 
 **Play it:** https://pantry-pellet-cat.vercel.app
 
-![pantry-pellet-cat Architecture](docs/architecture.svg)
-
-<details>
-<summary>Technical Architecture &amp; Audit Flowchart (Mermaid)</summary>
-
-```mermaid
-flowchart TB
-    subgraph Entry["1. Entry & Interface (JavaScript/HTML)"]
-        UI["render.js, fx.js"]
-    end
-    subgraph Core["2. Audited Code Modules"]
-        Logic["jar, tin, sack, barrel"]
-    end
-    subgraph Data["3. State, Assets & Integrations"]
-        Store["Local Runtime"]
-        Audit["[AUDIT] No CI/CD workflow (.github/workflows)"]
-    end
-    UI -->|"Invokes / Events"| Logic
-    Logic -->|"Reads / Writes"| Store
-    Logic -.->|"Audit Finding"| Audit
-```
-
-</details>
+![Screenshot of Pantry Pellet Cat](docs/screenshot.jpg)
 
 ## Features
 
